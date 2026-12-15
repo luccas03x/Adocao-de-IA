@@ -125,6 +125,6 @@ Ajudei no desenvolvimento do **front-end** e na **documentação** do projeto, e
 | José Luis da Costa Junior | [@ReddyMaine](https://github.com/ReddyMaine) |
 | Leonardo Hossokawa de Oliveira | [@hossokawa](https://github.com/hossokawa) |
 | Luccas Alberto Geraldes Andrade | [@luccas03x](https://github.com/luccas03x) |
-| Nathan Silva Barreto | ━━━━━ |
+| Nathan Silva Barreto | ━━━━━━━━━━ |
 
 **Orientador:** Prof. Nelson Aguiar
