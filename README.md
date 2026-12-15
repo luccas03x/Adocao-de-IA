@@ -2,7 +2,7 @@
 <p align="center"><i>Uma plataforma que mede o quanto uma empresa está pronta para adotar inteligência artificial e diz o que fazer primeiro</i></p>
 
 <p align="center">
-  <img src="docs/banner.png" alt="Página inicial do Adoção de IA, com a Ada, a IA do sistema, e um exemplo de resultado com o índice geral e a nota de cada dimensão" width="100%">
+  <img src="docs/banner-2.png" alt="Página inicial do Adoção de IA, com a Ada, a IA do sistema, e um exemplo de resultado com o índice geral e a nota de cada dimensão" width="100%">
 </p>
 
 <p align="center">
