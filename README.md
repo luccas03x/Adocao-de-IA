@@ -105,7 +105,7 @@ cd frontend && npm test
 
 ## 👤 Minha participação
 
-Ajudei no desenvolvimento do **front-end** e na **documentação** do projeto, e fiz sozinho o **formulário de validação** que os especialistas responderam para avaliar o questionário.
+Ajudei no desenvolvimento do **front-end** e na **documentação** do projeto, e fiz o **formulário de validação** que os especialistas responderam para avaliar o questionário.
 
 ## 🔗 Links do projeto
 
@@ -128,5 +128,3 @@ Ajudei no desenvolvimento do **front-end** e na **documentação** do projeto, e
 | Nathan Silva Barreto | ━━━━━ |
 
 **Orientador:** Prof. Nelson Aguiar
-
-O repositório original do grupo está em [GeovanedosSantos/analise-adocao-de-ia](https://github.com/GeovanedosSantos/analise-adocao-de-ia).
