@@ -111,7 +111,7 @@ Ajudei no desenvolvimento do **front-end** e na **documentação** do projeto, e
 
 - **[Site do projeto](https://analisedeia.duckdns.org/):** o sistema publicado e funcionando, onde dá para criar uma conta e fazer a avaliação da sua empresa.
 - **[Artigo na revista ARACÊ](https://revistaarace.com.br/arace/pt_BR/article/view/9874):** o artigo científico *Modelo de prontidão organizacional para IA*, publicado em 2026, que descreve a revisão da literatura, as dimensões e os fatores do modelo e a validação com especialistas.
-- **[Post no LinkedIn](https://www.linkedin.com/posts/felipe-carvalho-amaral-572377328_engenhariadesoftware-inteligenciaartificial-ugcPost-7536576621194088449-QFGN/):** a publicação do Felipe, colega do grupo, contando como unimos a pesquisa acadêmica com o desenvolvimento do sistema, com prints da plataforma e os links para o site e para o artigo.
+- **[Post no LinkedIn](https://www.linkedin.com/posts/felipe-carvalho-amaral-572377328_engenhariadesoftware-inteligenciaartificial-ugcPost-7536576621194088449-QFGN/):** conta como unimos a pesquisa acadêmica com o desenvolvimento do sistema, com prints da plataforma e os links para o site e para o artigo.
 - **[Formulário de validação de conteúdo](https://docs.google.com/forms/d/e/1FAIpQLScR65Bg5sYOrZ1NC5KfAg5rFe2ehWYq8KSoFbjzqVyAdxSMrw/viewform):** o formulário que eu criei para os especialistas avaliarem o questionário. Cada afirmação foi avaliada pela relevância, numa escala de 1 a 4, e classificada como essencial, útil ou desnecessária. Foi com essas respostas que o grupo revisou os itens do modelo.
 
 ## 👥 Equipe
