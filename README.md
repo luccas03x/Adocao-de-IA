@@ -118,12 +118,12 @@ Ajudei no desenvolvimento do **front-end** e na **documentação** do projeto, e
 
 | Integrante | GitHub |
 |---|---|
-| Arthur Gomes Paião | ━━━━━ |
-| Felipe Carvalho Amaral | ━━━━━ |
+| Arthur Gomes Paião | [@ArthurPaiao](https://github.com/ArthurPaiao) |
+| Felipe Carvalho Amaral | [@FelipeCarvalho989](https://github.com/FelipeCarvalho989) |
 | Geovane dos Santos Martins | [@GeovanedosSantos](https://github.com/GeovanedosSantos) |
-| Gustavo Alexandre Ruckert | ━━━━━ |
+| Gustavo Alexandre Ruckert | [@Ruck4s](https://github.com/Ruck4s) |
 | José Luis da Costa Junior | [@ReddyMaine](https://github.com/ReddyMaine) |
-| Leonardo Hossokawa de Oliveira | ━━━━━ |
+| Leonardo Hossokawa de Oliveira | [@hossokawa](https://github.com/hossokawa) |
 | Luccas Alberto Geraldes Andrade | [@luccas03x](https://github.com/luccas03x) |
 | Nathan Silva Barreto | ━━━━━ |
 
