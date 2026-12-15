@@ -109,6 +109,7 @@ Ajudei no desenvolvimento do **front-end** e na **documentação** do projeto, e
 
 ## 👥 Equipe
 
+**Orientador:** Prof. Nelson Aguiar
 | Integrante | GitHub |
 |---|---|
 | Arthur Gomes Paião | [@ArthurPaiao](https://github.com/ArthurPaiao) |
@@ -119,8 +120,6 @@ Ajudei no desenvolvimento do **front-end** e na **documentação** do projeto, e
 | Leonardo Hossokawa de Oliveira | [@hossokawa](https://github.com/hossokawa) |
 | Luccas Alberto Geraldes Andrade | [@luccas03x](https://github.com/luccas03x) |
 | Nathan Silva Barreto | ━━━━━━━━ |
-
-**Orientador:** Prof. Nelson Aguiar
 
 ## 🔗 Links do projeto
 
